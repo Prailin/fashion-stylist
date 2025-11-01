@@ -1,0 +1,2 @@
+from model.fashion_embedder import FashionEmbedder
+print(FashionEmbedder)
